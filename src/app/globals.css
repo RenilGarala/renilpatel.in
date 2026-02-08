@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin '@tailwindcss/typography';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+ --shadow-custom:
+  0px 2px 3px -1px rgba(0, 0, 0, 0.1), 0px 1px 0px 0px rgba(25, 28, 33, 0.02),
+  0px 0px 0px 1px rgba(25, 28, 33, 0.08);
+--shadow-custom-dark: 
+  0px 2px 3px -1px rgba(255, 255, 255, 0.08), 0px 1px 0px 0px rgba(255, 255, 255, 0.01),
+  0px 0px 0px 1px rgba(255, 255, 255, 0.08);
+
+  --color-primary: var(--color-neutral-800);
+  --color-secondary: var(--color-neutral-500);
+  --text-primary: var(--color-neutral-800);
+  --text-secondary: var(--color-neutral-500);
+
+  --shadow-input:
+    0px 2px 3px -1px rgba(0, 0, 0, 0.1),
+    0px 1px 0px 0px rgba(25, 28, 33, 0.02),
+    0px 0px 0px 1px rgba(25, 28, 33, 0.08);
+
+  --pattern-fg: var(--color-neutral-300);
+}
+.dark {
+  --color-primary: var(--color-neutral-100);
+  --color-secondary: var(--color-neutral-400);
+  --text-primary: var(--color-neutral-100);
+  --text-secondary: var(--color-neutral-400);
+  --pattern-fg: var(--color-neutral-800);
+  --shadow-custom:
+  0px 2px 3px -1px rgba(0, 0, 0, 0.1), 0px 1px 0px 0px rgba(25, 28, 33, 0.02),
+  0px 0px 0px 1px rgba(25, 28, 33, 0.08);
+}
+
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+.lenis.lenis-autoToggle {
+  transition-property: overflow;
+  transition-duration: 1ms;
+  transition-behavior: allow-discrete;
+}

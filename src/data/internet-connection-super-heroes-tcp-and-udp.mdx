@@ -1,0 +1,73 @@
+---
+title: "Serialization and Deserialization in JavaScript"
+description: "Learn what serialization and deserialization are in JavaScript with examples and practical use cases."
+date: 2025-02-10
+image: "https://cdn.hashnode.com/res/hashnode/image/upload/v1739205815350/bc75fdb3-4c81-4ae8-8ef8-2311a357e36e.png?w=1600&h=840&fit=crop&crop=entropy&auto=compress,format&format=webp"
+---
+
+# Serialization and Deserialization in JavaScript
+
+In JavaScript, data often needs to be stored or transferred efficiently.  
+This is where **serialization** and **deserialization** come into play.
+
+---
+
+## What is Serialization?
+
+**Serialization** is the process of converting a JavaScript object into a structured format (usually a **string**).
+
+The most common serialization format is **JSON (JavaScript Object Notation)** — it’s easy for both humans and machines to read and write.
+
+### Example
+
+```js
+const data = {
+  name: "Renil",
+  age: 20,
+  city: "Rajkot"
+};
+
+// Convert object -> String (JSON) (serialization)
+const serializedData = JSON.stringify(data);
+console.log(serializedData);
+// Output: {"name":"Renil","age":20,"city":"Rajkot"}
+```
+Now, our data is in a JSON string format.
+
+---
+
+## What is Deserialization?
+
+**Deserialization** is the process of converting serialized data (a JSON string) back into a JavaScript object, so it can be used in the program.
+
+Example
+```js
+// Convert JSON string back to a JavaScript object (deserialization)
+const deserializedData = JSON.parse(serializedData);
+console.log(deserializedData);
+// Output: { name: 'Renil', age: 20, city: 'Rajkot' }
+```
+
+Now, our data is reconstructed.
+
+![](https://cdn.hashnode.com/res/hashnode/image/upload/v1739203811021/36f73f7b-a406-4081-8310-6373abedf98d.png?auto=compress,format&format=webp)
+
+---
+
+## Why serialization and deserialization is important in js
+
+serialization and deserialization are used for copying objects in JavaScript. When you assign an object to another variable, it creates a reference, not a new copy. To create a deep copy (a completely independent object), serialization and deserialization can be used.
+
+```js
+let original = { name: "Renil", age: 20 };
+let copy = JSON.parse(JSON.stringify(original));
+
+copy.age = 25;
+console.log(original.age); // 30
+```
+
+Here, JSON.stringify() serializes the object into a string, and JSON.parse() deserializes it back into a new object. This ensures copy is independent of original.
+
+---
+
+Thank you for reading! and don't forget to give feedback and share with your friends!
