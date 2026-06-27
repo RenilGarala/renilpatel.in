@@ -7,10 +7,10 @@ import { Timeline } from "@/components/Timeline";
 
 export default function AboutPage() {
   return (
-    <div className="flex min-h-screen flex-col items-start justify-start bg-neutral-100 dark:bg-neutral-950 -mb-10">
-      <Container className="min-h-screen bg-white md:pb-10 dark:bg-neutral-900">
-        <div className="border-neutral-200 border-b w-[52rem] pb-4 md:pt-20 dark:border-neutral-800">
-          <div className="mt-3 flex items-center">
+    <div className="flex min-h-screen w-full flex-col items-start justify-start bg-neutral-100 dark:bg-neutral-950">
+      <Container className="min-h-screen bg-white pb-10 dark:bg-neutral-900">
+        <div className="border-neutral-200 border-b w-full pb-4 pt-20 dark:border-neutral-800">
+          <div className="mt-3 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-0">
             <Heading>About Me</Heading>
             <TextFlip />
           </div>

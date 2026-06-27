@@ -59,7 +59,7 @@ export default async function SingleBlogPage({ params }: Props) {
 
   return (
     <div className="mx-auto flex w-full max-w-4xl items-start justify-start bg-neutral-100 dark:bg-neutral-950">
-      <Container className="min-h-screen w-full p-4 pt-20 md:pb-10 dark:bg-neutral-900">
+      <Container className="min-h-screen w-full p-4 pt-20 pb-10 dark:bg-neutral-900">
         <article className="prose prose-lg dark:prose-invert max-w-none p-4 pt-5">
           {/* Blog header */}
           <header className="mb-8">

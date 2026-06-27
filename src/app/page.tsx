@@ -12,11 +12,11 @@ import { projects } from "@/constants/project";
 export default function Home() {
 
   return (
-    <div className="flex min-h-screen flex-col items-start justify-start bg-neutral-100 md:flex-row dark:bg-neutral-950">
+    <div className="flex min-h-screen w-full flex-col items-start justify-start bg-neutral-100 md:flex-row dark:bg-neutral-950">
        <SmoothScroll />
-      <Container className="relative min-h-screen bg-white md:pb-10 dark:bg-neutral-900">
-        <div className="pb-4 md:pt-20">
-          <div className="mt-3 flex items-center">
+      <Container className="relative min-h-screen bg-white pb-10 dark:bg-neutral-900">
+        <div className="pb-4 pt-20">
+          <div className="mt-3 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-0">
             <Heading>Renil Garala</Heading>
             <TextFlip />
           </div>

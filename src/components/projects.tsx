@@ -33,7 +33,7 @@ export const Projects = ({
                 delay: idx * 0.1,
                 ease: "easeInOut",
               }}
-              className="h-72 w-full overflow-hidden rounded-xl transition-shadow"
+              className="h-auto md:h-72 w-full overflow-hidden rounded-xl transition-shadow"
             >
               <Image
                 src={project.src}
@@ -41,9 +41,9 @@ export const Projects = ({
                 height={300}
                 width={300}
                 priority
-                className="md:h-44 md:w-full h-20 w-20 rounded-xl object-cover transition duration-200 group-hover:scale-[1.05]"
+                className="h-40 md:h-44 w-full rounded-xl object-cover transition duration-200 group-hover:scale-[1.05]"
               />
-              <div className="mt-6 transition-all duration-300 ease-in group-hover:ml-3">
+              <div className="mt-4 md:mt-6 transition-all duration-300 ease-in group-hover:ml-3">
                 <h2 className="font-bold tracking-tight text-neutral-600 dark:text-neutral-200">
                   {project.title}
                 </h2>

@@ -45,7 +45,7 @@ export default function ContactForm() {
     <div className="mx-auto max-w-lg py-10">
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-          <div className="flex w-full gap-4">
+          <div className="flex flex-col sm:flex-row w-full gap-4">
             <FormField
               control={form.control}
               name="firstname"

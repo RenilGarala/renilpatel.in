@@ -6,7 +6,7 @@ export default function NotFound() {
   return (
     <Container>
       <Link href="/">
-        <div className="flex min-h-screen w-[52rem] flex-col items-center justify-center p-4 text-center">
+        <div className="flex min-h-screen w-full flex-col items-center justify-center p-4 text-center">
           <FuzzyText
             baseIntensity={0.2}
             hoverIntensity={0.4}

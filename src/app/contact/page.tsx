@@ -6,8 +6,8 @@ import { SubHeading } from "@/components/SubHeading";
 
 export default function AboutPage() {
   return (
-    <div className="flex min-h-screen flex-col w-[52rem] items-start justify-start gap-4 bg-neutral-100 dark:bg-neutral-950 -mb-10">
-      <Container className="min-h-screen bg-white md:pt-20 md:pb-10 dark:bg-neutral-900">
+    <div className="flex min-h-screen flex-col w-full items-start justify-start gap-4 bg-neutral-100 dark:bg-neutral-950">
+      <Container className="min-h-screen bg-white pt-20 pb-10 dark:bg-neutral-900">
         <div className="border-neutral-200 border-b pb-4 shadow-sm dark:border-neutral-800">
           <div className="mt-3 flex items-center">
           <Heading>Contact Me</Heading>

@@ -41,7 +41,7 @@ export function NavbarComp() {
 
   return (
     <Container className="relative">
-      <Navbar className="top-0 mx-auto md:w-[52rem] relative md:fixed">
+      <Navbar className="top-0 mx-auto w-full max-w-[52rem] px-8 lg:px-0 relative md:fixed">
         <NavBody>
           <div className="flex flex-1">
             <NavbarLogo />

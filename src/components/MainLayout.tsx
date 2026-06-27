@@ -6,10 +6,10 @@ import { Scale } from "@/components/scale";
 
 export const MainLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-    <div className="relative isolate mx-auto flex w-[20rem] md:w-[56rem] justify-center gap-0 bg-white dark:bg-neutral-900">
+    <div className="relative isolate mx-auto flex w-full max-w-[56rem] px-8 lg:px-0 justify-center gap-0 bg-white dark:bg-neutral-900">
       <Scale className="right-0" />
-      <div>
-        <div>
+      <div className="w-full flex justify-center">
+        <div className="w-full max-w-[52rem]">
         <NavbarComp />
           {children}
           <Footer />

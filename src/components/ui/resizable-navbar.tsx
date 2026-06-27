@@ -98,7 +98,7 @@ export const NavBody = ({ children, className, visible }: NavBodyProps) => {
         damping: 50,
       }}
       style={{
-        minWidth: "800px",
+        minWidth: visible ? "min(100%, 500px)" : "100%",
       }}
       className={cn(
         "relative z-[60] mx-auto hidden w-full max-w-7xl flex-row items-center justify-between self-start rounded-full bg-transparent px-4 py-2 md:flex dark:bg-transparent",
@@ -164,7 +164,7 @@ export const MobileNav = ({ children, className, visible }: MobileNavProps) => {
         damping: 50,
       }}
       className={cn(
-        "absolute z-50 flex w-full max-w-[calc(100vw-2rem)] mx-auto flex-col items-center justify-between bg-transparent px-4 py-2 md:hidden",
+        "absolute inset-x-0 z-50 flex w-full max-w-[calc(100vw-4rem)] mx-auto flex-col items-center justify-between bg-transparent px-4 py-2 md:hidden",
         visible && "bg-white/80 dark:bg-neutral-950/80",
         className,
       )}

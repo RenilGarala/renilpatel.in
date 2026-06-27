@@ -18,17 +18,17 @@ export const LandingBlogs = async () => {
           key={blog.slug}
         >
           <Link key={blog.slug} href={`/blog/${blog.slug}`}>
-            <div className="group flex items-start justify-between rounded-xl p-5">
+            <div className="group flex flex-col md:flex-row md:items-start justify-between rounded-xl p-5 gap-2 md:gap-0">
               <div className="flex-1">
                 <h2 className="text-lg font-semibold text-neutral-700 group-hover:underline dark:text-neutral-200">
                   {blog.title}
                 </h2>
-                <p className="mt-2 w-[68%] text-sm text-neutral-500 md:text-base dark:text-neutral-400">
+                <p className="mt-2 w-full md:w-[68%] text-sm text-neutral-500 md:text-base dark:text-neutral-400">
                   {blog.description}
                 </p>
               </div>
 
-              <div className="pl-4 text-sm whitespace-nowrap text-neutral-500 dark:text-neutral-400">
+              <div className="md:pl-4 text-sm whitespace-nowrap text-neutral-500 dark:text-neutral-400">
                 {new Date(blog.date).toLocaleDateString("en-IN", {
                   year: "numeric",
                   month: "short",
